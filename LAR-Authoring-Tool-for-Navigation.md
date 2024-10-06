@@ -18,6 +18,12 @@
 <hr style="border-top: 2px solid #333;">
 
 ## 1. About
+
+Reference :
+1. Brata, K.C., Funabiki, N., Panduman, Y.Y.F. and Fajrianti, E.D., 2024. An Enhancement of Outdoor Location-Based Augmented Reality Anchor Precision through VSLAM and Google Street View. Sensors (Basel, Switzerland), 24(4). https://doi.org/10.3390/s24041161
+2. Brata, K.C., Funabiki, N., Riyantoko, P.A., Panduman, Y.Y.F. and Mentari, M., 2024. Performance Investigations of VSLAM and Google Street View Integration in Outdoor Location-Based Augmented Reality under Various Lighting Conditions. Electronics, 13(15), p.2930. https://doi.org/10.3390/electronics13152930
+
+
 <p align="justify"> 
 For your reference, here the videos which show the differentiation between existing authoring tools and our proposed.
 <br/>
