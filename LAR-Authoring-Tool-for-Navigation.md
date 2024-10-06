@@ -22,9 +22,9 @@
 For your reference, here the videos which show the differentiation between existing authoring tools and our proposed.
 <br/>
 <br/>
-Desktop-based : [https://www.youtube.com/watch?v=wVeHnhTGHug](https://www.youtube.com/watch?v=wVeHnhTGHug)
+Desktop-based : <a href ="https://www.youtube.com/watch?v=wVeHnhTGHug">https://www.youtube.com/watch?v=wVeHnhTGHug</a>
 <br/>
-Our Proposed  : [https://www.youtube.com/watch?v=yvxzu1YUFFE](https://www.youtube.com/watch?v=yvxzu1YUFFE)
+Our Proposed  : <a href = "https://www.youtube.com/watch?v=yvxzu1YUFFE">https://www.youtube.com/watch?v=yvxzu1YUFFE</a>
 <br/>
 </p>
 
