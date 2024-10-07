@@ -39,7 +39,7 @@ Published works:
 ## 2. LAR Authoring Tool User Interface
 <p align="justify"> 
   <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/Map_UI.jpeg" alt="UI" width="400" height="600"/>  
-  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="800" height="600" />
+  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="600" height="600" />
 </p>
 
 
@@ -75,11 +75,12 @@ Before Installation:
 
 ## 4. HARUS Questionnaire
 <br/>
-We're thrilled you're here to join our testing adventure! 🚀
+<p> We're thrilled you're here to join our testing adventure! 🚀
 Before further dive in, we need a little bit of your info to get things rolling. So please, fill out your details first. After that, it's time for the main event – the 2 minutes questionnaire! 🎯
 
 Don’t worry, it’s super easy and your feedback will help us make everything even better. 
-<p>
+</p>
+<br/>
 HARUS questionnaire:  <a href ="https://s.ub.ac.id/harus">(https://s.ub.ac.id/harus)</a>
 
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
