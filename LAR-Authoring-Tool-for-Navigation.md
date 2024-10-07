@@ -38,8 +38,9 @@ Published works:
 
 ## 2. LAR Authoring Tool User Interface
 <p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page2.png" alt="flutter" width="900" />
+  <img src="https://www.mdpi.com/sensors/sensors-24-01161/article_deploy/html/images/sensors-24-01161-g008.png" alt="UI" width="900" />
 </p>
+
 
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
