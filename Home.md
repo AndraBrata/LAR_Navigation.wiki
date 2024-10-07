@@ -38,7 +38,8 @@ Published works:
 
 ## 2. LAR Authoring Tool User Interface
 <p align="justify"> 
-  <img src="https://www.mdpi.com/sensors/sensors-24-01161/article_deploy/html/images/sensors-24-01161-g008.png" alt="UI" width="900" />
+  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/Map_UI.jpeg" alt="UI" width="400" height="600"/>  
+  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="800" height="600" />
 </p>
 
 
