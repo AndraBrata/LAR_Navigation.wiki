@@ -1,10 +1,12 @@
 
 ####  LAR_Authoring_Tool_Navigation
 
+<hr style="border-top: 2px solid #333;">
+
 1. 📜 [About](#1-page-1) 
 2. 📑 [LAR Authoring Tool User Interface](#2-page-2) 
-3. 🔖 [Page 3](#3-page-3) 
-4. 📝 [Page 4](#4-page-4) 
+3. 🔖 [Application Download](#3-page-3) 
+4. 📝 [HARUS Questionnaire](#4-page-4) 
 5. 📝 [Page 5](#5-page-5) 
 6. 📝 [Page 6](#6-page-6) 
 7. 📝 [Page 7](#7-page-7) 
@@ -12,8 +14,6 @@
 9. 📝 [Page 9](#9-page-9) 
 10. 📝 [Page 10](#10-page-10) 
 
-
-<hr style="border-top: 2px solid #333;">
 
 ## 1. About
 A lot of works are necessary for mapping virtual objects into real-world environments using multiple tools and software development kits (SDKs) that require extensive programming skills, which increases difficulty to novices. As a result, an efficient authoring tool has been strongly demanded to simplify the creations of immersive AR objects. 
@@ -37,7 +37,7 @@ Published works:
 2. Brata, K.C., Funabiki, N., Riyantoko, P.A., Panduman, Y.Y.F. and Mentari, M., 2024. Performance Investigations of VSLAM and Google Street View Integration in Outdoor Location-Based Augmented Reality under Various Lighting Conditions. Electronics, 13(15), p.2930. https://doi.org/10.3390/electronics13152930
 </p>
 
-<a href="#3-page-3" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
+<a href="#1-page-1" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
 
@@ -46,78 +46,24 @@ Published works:
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page2.png" alt="flutter" width="900" />
 </p>
 
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
+<a href="#1-page-1" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-## 3. Page 3
+
+## 3. Application Download
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page3.png" alt="flutter" width="900" />
 </p>
 
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
+<a href="#1-page-1" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-## 4. Page 4
+
+## 4. HARUS Questionnaire
 <p align="justify"> 
   <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page4.png" alt="flutter" width="900" />
 </p>
 
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
+<a href="#1-page-1" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-## 5. Page 5
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page5.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
-
-## 6. Page 6
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page6.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
-
-## 7. Page 7
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page7.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
-
-## 8. Page 8
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page8.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
-
-## 9. Page 9
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page9.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
-
-## 10. Page 10
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page10.png" alt="flutter" width="900" />
-</p>
-
-<a href="#fplas-interface" style="font-size: 0.1px; color: #FF0000;">if back to top ↑ </a>
-
-<hr style="border-top: 2px solid #333;">
