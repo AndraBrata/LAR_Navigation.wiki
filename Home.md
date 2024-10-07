@@ -39,7 +39,7 @@ Published works:
 ## 2. LAR Authoring Tool User Interface
 <p align="justify"> 
   <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/Map_UI.jpeg" alt="UI" width="400" height="600"/>  
-  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="600" height="600" />
+  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="400" height="600" />
 </p>
 
 
@@ -56,13 +56,15 @@ Apk Download and then install it on Android OS min Android 9.0 :  <a href ="http
 <br/>
 <br/>
 If you have difficulty when install, check the smartphone security setting.
+<br/>
 Before Installation:
+<br/>
 1. Go to your Android Settings > Apps & Notifications
 2. Select Advanced or the three dots at the top-right corner – users might see either option depending on their device
 3. Select Special App Access
 4. Choose Install Unknown Apps
 5. Select the apps you want to allow to sideload apk files
-
+<br/>
 <img src="https://img.gadgethacks.com/img/original/29/78/63660253148175/0/636602531481752978.jpg" alt="os" width="400" height="600"/> 
 <img src="https://img.gadgethacks.com/img/original/74/26/63660253163487/0/636602531634877426.jpg" alt="os" width="400" height="600"/> 
  
@@ -72,18 +74,15 @@ Before Installation:
 <hr style="border-top: 2px solid #333;">
 
 
-
 ## 4. HARUS Questionnaire
 <br/>
-<p> We're thrilled you're here to join our testing adventure! 🚀
-Before further dive in, we need a little bit of your info to get things rolling. So please, fill out your details first. After that, it's time for the main event – the 2 minutes questionnaire! 🎯
-
+<p> We're thrilled you're here to join our testing adventure! 🚀 <br/>
+The 2 minutes questionnaire! 🎯 <br/> 
 Don’t worry, it’s super easy and your feedback will help us make everything even better. 
 </p>
 <br/>
+<h2>
 HARUS questionnaire:  <a href ="https://s.ub.ac.id/harus">(https://s.ub.ac.id/harus)</a>
-
+</h2><br/>
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
-
-
