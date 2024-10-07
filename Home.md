@@ -59,10 +59,10 @@ If you have difficulty when install, check the smartphone security setting.
 <br/>
 Before Installation:
 <br/>
-1. Go to your Android Settings > Apps & Notifications
-2. Select Advanced or the three dots at the top-right corner – users might see either option depending on their device
-3. Select Special App Access
-4. Choose Install Unknown Apps
+1. Go to your Android Settings > Apps & Notifications<br/>
+2. Select Advanced or the three dots at the top-right corner – users might see either option depending on their device<br/>
+3. Select Special App Access<br/>
+4. Choose Install Unknown Apps<br/>
 5. Select the apps you want to allow to sideload apk files
 <br/>
 <img src="https://img.gadgethacks.com/img/original/29/78/63660253148175/0/636602531481752978.jpg" alt="os" width="400" height="600"/> 
