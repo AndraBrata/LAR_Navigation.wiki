@@ -49,9 +49,24 @@ Published works:
 
 
 ## 3. Application Download
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page3.png" alt="flutter" width="900" />
+<br/>
+<p>
+Apk Download and then install it on Android OS min Android 9.0 :  <a href ="https://github.com/AndraBrata/LAR_Navigation/blob/main/app-debug.apk">### APK download</a>
 </p>
+<br/>
+<br/>
+If you have difficulty when install, check the smartphone security setting.
+Before Installation:
+1. Go to your Android Settings > Apps & Notifications
+2. Select Advanced or the three dots at the top-right corner – users might see either option depending on their device
+3. Select Special App Access
+4. Choose Install Unknown Apps
+5. Select the apps you want to allow to sideload apk files
+
+<img src="https://img.gadgethacks.com/img/original/29/78/63660253148175/0/636602531481752978.jpg" alt="os" width="400" height="600"/> 
+<img src="https://img.gadgethacks.com/img/original/74/26/63660253163487/0/636602531634877426.jpg" alt="os" width="400" height="600"/> 
+ 
+<br/>
 
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
@@ -59,9 +74,13 @@ Published works:
 
 
 ## 4. HARUS Questionnaire
-<p align="justify"> 
-  <img src="https://github.com/lynnhtetaung/fplas-2024/blob/blog/assets/page4.png" alt="flutter" width="900" />
-</p>
+<br/>
+We're thrilled you're here to join our testing adventure! 🚀
+Before further dive in, we need a little bit of your info to get things rolling. So please, fill out your details first. After that, it's time for the main event – the 2 minutes questionnaire! 🎯
+
+Don’t worry, it’s super easy and your feedback will help us make everything even better. 
+<p>
+HARUS questionnaire:  <a href ="https://s.ub.ac.id/harus">(https://s.ub.ac.id/harus)</a>
 
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
