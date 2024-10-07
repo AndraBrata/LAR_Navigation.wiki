@@ -1,5 +1,5 @@
  
-####  LAR_Authoring_Tool_Navigation
+#LAR_Authoring_Tool_Navigation
 
 <hr style="border-top: 2px solid #333;">
 
