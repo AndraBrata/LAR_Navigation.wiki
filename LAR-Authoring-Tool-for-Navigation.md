@@ -1,6 +1,8 @@
 
 # LAR_Authoring_Tool_Navigation
 
+A lot of works are necessary for mapping virtual objects into real-world environments using multiple tools and software development kits (SDKs) that require extensive programming skills, which increases difficulty to novices. As a result, an efficient authoring tool has been strongly demanded to simplify the creations of immersive AR objects. 
+We propose an outdoor Location-based Augmented Reality creation tools which can support developers to register and create AR experience directly form smartphone (in-situ). This authoring tool adapts Visual-inertial sensors into the AR engine architecture to provide real-time localization and mapping. This is achieved by offloading the computation-intensive modules with VSLAM/GSV to the AR engine [1][2]. Thus, it can capture the surrounding environment in real-time, enabling the AR developer to intuitively place the virtual objects on-site within the actual environment without complex programming.
 
 ### LAR Authoring Tool User Interface
 1. 📜 [About](#1-page-1) 
