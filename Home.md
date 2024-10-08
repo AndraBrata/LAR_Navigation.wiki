@@ -39,7 +39,7 @@ Published works:
 
 ## 2. LAR Authoring Tool User Interface
 <p align="justify"> 
-  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/Map_UI.jpeg" alt="UI" width="300" height="500"/>  
+  <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/Map_UI.jpeg" alt="UI" width="250" height="500"/>  
   <img src="https://github.com/AndraBrata/LAR_Navigation/blob/main/UI%20Draft.png" alt="UI_draft" width="600" height="500" />
 </p>
 
