@@ -76,21 +76,24 @@ Before Installation:
 <hr style="border-top: 2px solid #333;">
 
 
-## 4. HARUS Questionnaire
+## 4. Usability Questionnaire
 <br/>
 <p> We're thrilled you're here to join our testing adventure! 🚀 <br/>
 The 2 minutes questionnaire! 🎯 <br/> 
 Don’t worry, it’s super easy and your feedback will help us make everything even better. 
 </p>
 <br/>
-<h2>
+<h3>
 HARUS questionnaire:  <a href ="https://s.ub.ac.id/harus">(https://s.ub.ac.id/harus)</a>
-</h2><br/>
+</h3><br/>
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
 
-## 5. UEQ Questionnaire
+## 5. Overall User Experience Questionnaire
 <br/>
+<h3>
+UEQ questionnaire:  <a href ="https://s.ub.ac.id/harus">(https://s.ub.ac.id/harus)</a>
+</h3><br/>
 
 <a href="#1-About" style="font-size: 0.1px; color: #FF0000;"> back to top ↑ </a>
 <hr style="border-top: 2px solid #333;">
